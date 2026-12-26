@@ -31,12 +31,11 @@
 
 ### Latest from [ghshow.top](https://ghshow.top)
 
-<!-- BLOG-POST-LIST:START -->
-- `2026-12-25` · [360 小时补底层与读开源 Commit 历史：一个非天赋型选手的 CS 自学账本](https://ghshow.top/blog/360-hours-cs-fundamentals-and-git-history/)
-- `2026-12-25` · [和 AI 深度协作的 4 个反直觉技巧：妄想感提示词、语音脑暴、防上下文稀释与多视角审稿](https://ghshow.top/blog/ai-prompting-and-context-tactics/)
-- `2026-12-25` · [别只存聊天记录：用「协作轨迹」与交叉 Review 接管 AI 工程质量](https://ghshow.top/blog/ai-trajectory-and-multi-model-review/)
-- `2026-12-25` · [用 250 行纯本地 Node 脚本从 1,433 篇 Obsidian 笔记安全挖矿：Fail-Closed 隐私防线实战](https://ghshow.top/blog/fail-closed-obsidian-mining-script/)
-- `2026-12-25` · [别把“能做出来”当成“值得做”：AI 时代找真需求的三道过滤网](https://ghshow.top/blog/finding-real-needs-in-ai-era/)
+<!-- BLOG-POST-LIST:START -->- `2026-12-25` · [别只存聊天记录：用「协作轨迹」与交叉 Review 接管 AI 工程质量](https://ghshow.top/blog/ai-trajectory-and-multi-model-review/)
+- `2026-12-25` · [学编程最怕“照着敲完就以为会了”：从卡死到破局的四条实操原则](https://ghshow.top/blog/learning-to-code-without-copying/)
+- `2026-11-08` · [AI 收的是时间税：省下的生成时间，在交付时才结算](https://ghshow.top/blog/ai-time-tax/)
+- `2026-11-08` · [课堂考的和面试面的不一样：从被评分到被验收](https://ghshow.top/blog/from-graded-to-reviewed/)
+- `2026-11-08` · [从哪读起：按你现在的处境选，不用从头看](https://ghshow.top/blog/where-to-start/)
 <!-- BLOG-POST-LIST:END -->
 
 <details>
