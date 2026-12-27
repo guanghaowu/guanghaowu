@@ -31,8 +31,7 @@
 
 ### Latest from [ghshow.top](https://ghshow.top)
 
-<!-- BLOG-POST-LIST:START -->
-- `2026-12-25` · [别只存聊天记录：用「协作轨迹」与交叉 Review 接管 AI 工程质量](https://ghshow.top/blog/ai-trajectory-and-multi-model-review/)
+<!-- BLOG-POST-LIST:START -->- `2026-12-25` · [别只存聊天记录：用「协作轨迹」与交叉 Review 接管 AI 工程质量](https://ghshow.top/blog/ai-trajectory-and-multi-model-review/)
 - `2026-12-25` · [学编程最怕“照着敲完就以为会了”：从卡死到破局的四条实操原则](https://ghshow.top/blog/learning-to-code-without-copying/)
 - `2026-11-08` · [AI 收的是时间税：省下的生成时间，在交付时才结算](https://ghshow.top/blog/ai-time-tax/)
 - `2026-11-08` · [课堂考的和面试面的不一样：从被评分到被验收](https://ghshow.top/blog/from-graded-to-reviewed/)
